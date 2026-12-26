@@ -1,0 +1,220 @@
+[
+  {
+    "title": "Canonical window",
+    "expected": "3 distinct logs",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          102,
+          "M",
+          "L",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          103,
+          "N",
+          "M",
+          []
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Replaced block",
+    "expected": "Branch mismatch",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          102,
+          "X",
+          "L",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          103,
+          "N",
+          "M",
+          []
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Missing height",
+    "expected": "Repair window",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          103,
+          "N",
+          "M",
+          []
+        ]
+      ]
+    }
+  },
+  {
+    "title": "No log receipt",
+    "expected": "Read logs",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          102,
+          "M",
+          "L",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          103,
+          "N",
+          "M",
+          null
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Duplicate log",
+    "expected": "3 distinct logs",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          102,
+          "M",
+          "L",
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          103,
+          "N",
+          "M",
+          []
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Wrong parent",
+    "expected": "Branch mismatch",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          102,
+          "M",
+          "L",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          103,
+          "N",
+          "X",
+          []
+        ]
+      ]
+    }
+  },
+  {
+    "title": "Two candidates",
+    "expected": "Repair window",
+    "input": {
+      "blocks": [
+        [
+          101,
+          "L",
+          "K",
+          [
+            0
+          ]
+        ],
+        [
+          102,
+          "M",
+          "L",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          102,
+          "M",
+          "L",
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          103,
+          "N",
+          "M",
+          []
+        ]
+      ]
+    }
+  }
+]
