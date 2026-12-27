@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" width="760" height="252" role="img"><title>WHALE INTELLIGENCE    /    Decision path</title><rect width="760" height="252" rx="14" fill="#091725"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 324" width="760" height="324" role="img"><title>WHALE INTELLIGENCE    /    Same height, new block</title><rect width="760" height="324" rx="14" fill="#091725"/>
 <path d="M475 48 Q570 58 630 4 T765 8" fill="none" stroke="#183444" stroke-width="1.4"/>
 <path d="M475 53 Q570 63 630 9 T765 13" fill="none" stroke="#183444" stroke-width="1.4"/>
 <path d="M475 58 Q570 68 630 14 T765 18" fill="none" stroke="#183444" stroke-width="1.4"/>
@@ -6,26 +6,31 @@
 <path d="M475 68 Q570 78 630 24 T765 28" fill="none" stroke="#183444" stroke-width="1.4"/>
 <path d="M475 73 Q570 83 630 29 T765 33" fill="none" stroke="#183444" stroke-width="1.4"/>
 <path d="M475 78 Q570 88 630 34 T765 38" fill="none" stroke="#183444" stroke-width="1.4"/>
-<text x="25" y="39" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">WHALE INTELLIGENCE    /    Decision path</text>
+<text x="25" y="39" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="22" font-weight="700">WHALE INTELLIGENCE    /    Same height, new block</text>
 <line x1="25" y1="60" x2="735" y2="60" stroke="#39546a" stroke-width="2"/>
-<text x="103" y="106" fill="#f0f6fa" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700">Block identity</text>
-<line x1="113" y1="133" x2="269" y2="133" stroke="#68e0c8" stroke-width="2"/>
-<path d="M259 127l10 6 -10 6" fill="none" stroke="#68e0c8" stroke-width="2"/>
-<circle cx="103" cy="133" r="5" fill="#68e0c8"/>
-<text x="288" y="106" fill="#f0f6fa" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700">Parent link</text>
-<line x1="298" y1="133" x2="454" y2="133" stroke="#68e0c8" stroke-width="2"/>
-<path d="M444 127l10 6 -10 6" fill="none" stroke="#68e0c8" stroke-width="2"/>
-<circle cx="288" cy="133" r="5" fill="#68e0c8"/>
-<text x="473" y="106" fill="#f0f6fa" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700">Log receipt</text>
-<line x1="483" y1="133" x2="639" y2="133" stroke="#68e0c8" stroke-width="2"/>
-<path d="M629 127l10 6 -10 6" fill="none" stroke="#68e0c8" stroke-width="2"/>
-<circle cx="473" cy="133" r="5" fill="#68e0c8"/>
-<text x="658" y="106" fill="#f0f6fa" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700">Review</text>
-<circle cx="658" cy="133" r="5" fill="#68e0c8"/>
-<text x="25" y="185" fill="#aed0e3" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700">OBSERVATION</text>
-<text x="25" y="221" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="500">Height occupied</text>
-<text x="265" y="185" fill="#ffac61" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700">EXCEPTION</text>
-<text x="265" y="221" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="500">Parent mismatch</text>
-<text x="510" y="185" fill="#68e0c8" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="700">RESPONSE</text>
-<text x="510" y="221" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="20" font-weight="500">Review chain branch</text>
+<text x="290" y="101" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="600">101</text>
+<text x="467" y="101" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="600">102</text>
+<text x="644" y="101" fill="#aed0e3" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="600">103</text>
+<text x="26" y="156" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="500">Expected</text>
+<rect x="251" y="120" width="78" height="53" rx="4" fill="#133740"/>
+<text x="290" y="156" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600">L</text>
+<line x1="332" y1="146" x2="419" y2="146" stroke="#68e0c8" stroke-width="2"/>
+<path d="M409 140l10 6 -10 6" fill="none" stroke="#68e0c8" stroke-width="2"/>
+<rect x="428" y="120" width="78" height="53" rx="4" fill="#133740"/>
+<text x="467" y="156" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600">M</text>
+<line x1="509" y1="146" x2="596" y2="146" stroke="#68e0c8" stroke-width="2"/>
+<path d="M586 140l10 6 -10 6" fill="none" stroke="#68e0c8" stroke-width="2"/>
+<rect x="605" y="120" width="78" height="53" rx="4" fill="#133740"/>
+<text x="644" y="156" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600">N</text>
+<text x="26" y="232" fill="#f0f6fa" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="500">Observed</text>
+<rect x="251" y="196" width="78" height="53" rx="4" fill="#133740"/>
+<text x="290" y="232" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600">L</text>
+<line x1="332" y1="222" x2="419" y2="222" stroke="#68e0c8" stroke-width="2"/>
+<path d="M409 216l10 6 -10 6" fill="none" stroke="#68e0c8" stroke-width="2"/>
+<rect x="428" y="196" width="78" height="53" rx="4" fill="#523628"/>
+<text x="467" y="232" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600">X</text>
+<text x="554" y="232" fill="#ffac61" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="600">×</text>
+<rect x="605" y="196" width="78" height="53" rx="4" fill="#133740"/>
+<text x="644" y="232" fill="#68e0c8" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600">N</text>
+<text x="26" y="296" fill="#ffe6bf" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="500">N names M as its parent. X cannot fill that role.</text>
 </svg>

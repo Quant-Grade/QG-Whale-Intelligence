@@ -2,19 +2,17 @@
 
 [Quant-Grade](https://github.com/Quant-Grade)  /  [Field guide](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/README.md)  /  On-chain research
 
-Whale Intelligence brings provider reports and Ethereum observations into a common review workflow. I wanted to preserve what the analyst saw when the same transfer was revised or its block was replaced.
+A transfer can disappear from the current chain while the block count stays exactly the same. I built Whale Intelligence to keep the original observation and its replacement available for review.
 
 [**Download the offline demo**](https://raw.githubusercontent.com/Quant-Grade/QG-Whale-Intelligence/main/demo.html) · [Project ZIP](https://github.com/Quant-Grade/QG-Whale-Intelligence/archive/refs/heads/main.zip) · [Engineering notes](https://github.com/Quant-Grade/Quant-Grade/blob/main/projects/whale-intelligence.md)
 
 ## When the block changes under a transfer
 
-A vendor can add a second leg to a transfer. A chain can replace the block containing the original log. The first changes the description of a movement. The second changes which observations belong to the current branch.
+The sample expects L, M and N. Replace M with X at height 102. The collector still sees three heights, but N names M as its parent. Reconnecting the history requires a check on both sides of the replacement.
 
-![Block identity → Parent link → Log receipt → Review. Height occupied. Parent mismatch. Review chain branch.](docs/decision.svg)
+![All three heights are present, but block X at 102 cannot be the parent M required by block N at 103.](docs/decision.svg)
 
-**Historical collection and recovery records · synthetic chain.** The design notes describe the wider project. The public exercise isolates one behavior with sample data. Operational inputs and the wider implementation stay private.
-
-Whale Intelligence brings vendor reports and Ethereum chain observations into a review workflow. A transfer can appear in fragments, get corrected or lose its place on the canonical chain. A reader needs the current view and enough history to understand how it changed.
+The [three-block exercise](cases.json) compares identities, parents and log receipts on a synthetic chain. The original provider adapters and wallet research stay private.
 
 ## Two ledgers answer different questions
 
@@ -39,9 +37,9 @@ A December exercise retained 273 provisional observations across two blocks. The
 
 Suppose the collector retains blocks 100 and 104. A repair fetches 101 through 103. Each recovered block has to name its predecessor, beginning with the saved identity of 100. The final block must also match the parent recorded by 104. Three consecutive heights can still belong to the wrong branch. Checking both ends catches a plausible sequence that cannot actually reconnect the stored observations.
 
-## Try the public edition
+## Break the chain in three different ways
 
-Save [demo.html](demo.html) with **Download raw file** and open it locally. The browser compares 7 synthetic scenarios evaluated by the [Python model](demo.py). Use **Inspect the sample input** to see the values behind each decision.
+Save [demo.html](demo.html) with **Download raw file** and open it locally. Choose **Inspect the sample input** to compare the saved cases with the [Python exercise](demo.py).
 
 ![Canonical window — 3 distinct logs](art/first.svg)
 
@@ -61,7 +59,7 @@ Start with the linked chain. Swap in the old branch and compare the height count
 
 The synthetic chain uses short labels for block identities. It starts from a supplied canonical window and checks stored observations against it. No wallet, node or provider is connected.
 
-**Look closer.** Keep the three heights occupied and swap one identity. A height-only completeness check still passes. The parent and identity checks reveal the break.
+Keep the three heights occupied and swap one identity. A height-only completeness check still passes. The parent and identity checks reveal the break.
 
 ### Run locally
 
